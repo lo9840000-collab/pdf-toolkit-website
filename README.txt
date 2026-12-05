@@ -24,7 +24,7 @@ Pricing set from user instructions:
 - Premium removes all ads, including rewarded-ad prompts, while subscription is active
 
 BEFORE PUBLISHING:
-1. Developer display name and support email have been filled in: Creative Developer / lohil1321@gmail.com. No business address or support hours are displayed.
+1. Developer display name and support email have been filled in: AI Developer / lohil1321@gmail.com. No business address or support hours are displayed.
 2. Audit actual app and SDK data collection. Update Privacy Policy with exact Firebase, App Check, backend, AI provider, advertising and payment details.
 3. Verify that all listed features exist in the released APK/version.
 4. Verify that Premium actually suppresses all ad formats and rewarded-ad prompts.
