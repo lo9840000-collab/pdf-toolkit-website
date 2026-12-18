@@ -36,3 +36,8 @@ RENDER:
 Create a Static Site from the GitHub repository.
 Build Command: leave blank.
 Publish Directory: .
+
+TEMPORARY SUBSCRIPTION VISIBILITY STATUS
+- Premium pricing and subscription sections are hidden from visitors.
+- Existing HTML content and pricing details are retained in source/comments for later reactivation.
+- Premium navigation links and related public FAQ/legal sections are hidden.
